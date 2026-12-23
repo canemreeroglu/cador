@@ -1,0 +1,136 @@
+﻿CADOR — Kişisel Türkçe Sesli Asistan
+====================================
+
+BAŞKA BİR BİLGİSAYARA KURMAK
+1. "Cador-Kurulum.zip" dosyasını yeni bilgisayara kopyalayın.
+2. Sağ tıklayıp "Tümünü ayıkla" deyin ve kalıcı bir yere çıkarın
+   (örneğin Belgeler\Cador). Masaüstündeki geçici bir yer olmasın;
+   Cador her açılışta bu klasörden çalışır.
+3. Çıkan klasörde "Kurulum.bat" dosyasına çift tıklayın ve adımları izleyin.
+   - Node.js, Git ve Claude Code yoksa kurar (sözleşme sorusuna "Y" deyin).
+   - Tarayıcıda Claude hesabınızla giriş yapmanızı ister.
+   - Masaüstüne "Cador" simgesi koyar ve Windows açılışına ekler.
+4. Kurulum bitince Cador kendiliğinden açılır.
+
+GEREKENLER
+- Windows 10 veya 11, internet bağlantısı
+- Claude aboneliği (Cador'un beyni Claude Code'dur; ayrıca API anahtarı gerekmez)
+- Google Chrome (yoksa Edge kullanılır)
+- Mikrofon ve hoparlör
+
+KULLANIM
+- Açmak: Masaüstündeki "Cador" simgesi (Windows açılınca kendiliğinden başlar).
+- İlk açılışta mikrofon izni verin.
+- Uyandırmak: "Hey Cador" deyin. Boşluk tuşu da dinlemeye geçirir.
+  (Alkış yalnızca ses kilidi kapalıyken uyandırır.)
+- Kapatmak: Cador penceresini ve görev çubuğundaki "Cador sunucuları" penceresini kapatın.
+
+EKRAN GÖRÜNÜMÜ
+- H tuşu (ya da üstteki daire düğmesi) ortadaki görünümü değiştirir:
+  küre, hologram (insansı), klasik. Söyleyerek de olur: "Hologram moduna geç."
+- Alttaki satıra komut yazabilirsiniz; konuşmak gerekmez.
+- Sağdaki göstergeler canlıdır. Panellerin başlığına basınca katlanır.
+- Kırmızı olağan renktir. Acil bir durumda ekran kehribar sarısına döner.
+- Hologram ekran kartını daha çok yorar; yavaşlarsa küreye dönün.
+
+KONUŞMA TANIMA VE GÜRÜLTÜ
+- Sesiniz bu bilgisayarda, ekran kartında yazıya dökülür; buluta gitmez.
+- Gürültü engelleme (RNNoise) kendiliğinden çalışır.
+- E tuşu tarayıcının bulut tanımasına geçirir, yine E ile geri dönülür.
+- Sık kullandığınız özel adları öğretmek için Cador.bat içine ekleyin:
+  set CADOR_WORDS=Hey Cador. Cador, hakediş, chiller, FirmaAdı.
+
+İLK YARDIM
+- "Nefes almıyor", "kanıyor", "elektrik çarptı" gibi sözlerde önce acil numarayı,
+  sonra adımları söyler. İnternetsiz de çalışır.
+- Acil numara Windows saat diliminden seçilir; elle: set CADOR_COUNTRY=uz ya da tr
+- İlk yardım eğitiminin ve acil servisin yerini tutmaz. Önce telefon edin.
+
+ANSİKLOPEDİ
+- Türkçe Vikipedi'nin tamamı çevrimdışı kullanılabilir (CC BY-SA 4.0).
+
+SES KİLİDİ (yalnızca sizin sesinize yanıt)
+- İlk açılışta kayıt ekranı gelir: üç kez "Hey Cador" deyip altı cümle okuyun.
+  Çevrede kimse konuşmasın; yaklaşık bir dakika sürer.
+- Bundan sonra Cador başkalarının sesini yok sayar.
+- K tuşu: ekranı yeniden açar (yeniden kaydet, kilidi aç/kapat).
+- Sesiniz sık sık tanınmazsa, her gün kullandığınız mikrofonla yeniden kaydedin.
+- Bu bir kolaylık filtresidir, parola değildir: sesinizin kaydı onu aldatabilir.
+- Kayıt bilgisayara özeldir; yeni bilgisayarda sesinizi yeniden kaydedin.
+
+EL HAREKETLERİ (kamera açılışta kendiliğinden açılır)
+- Açık avuç, 1 saniye: Cador uyuyorsa dinler, konuşuyorsa susar.
+- Yumruk, 1 saniyeden biraz uzun: beklemeye geçer.
+- İşaret parmağı: imleç. Çimdik: pencereyi tut ve taşı. İki parmak: kaydır.
+- G tuşu kamerayı kapatır ve bu tercihi hatırlar.
+
+İNTERNETSİZ ÇALIŞMA
+- İnternet kesilince kendiliğinden yerel moda geçer, gelince Claude'a döner.
+- Yerel modda: Türkçe dinler ve yanıtlar; Outlook'taki mailleri, takvimi,
+  dosyaları, hafızasını ve son ajan raporlarını kullanır.
+- Yerel modda yapılmaz: mail göndermek, silmek, web araması, ayrıntılı analiz.
+- Ses internetsizken erkek sesidir (Tolga); Emel sesi internet ister.
+- Dosyalar D:\Cador-Yerel klasöründedir. Başka bilgisayarda bu klasörü de
+  kopyalayın ve Cador.bat içindeki CADOR_LOCAL_DIR satırını düzeltin.
+
+TELEFON (iPhone)
+- Cador açıkken P tuşuna basın, QR kodunu iPhone kamerasıyla okutun.
+- Telefon ve bilgisayar aynı Wi-Fi ağında olmalı.
+- Telefondan Cador'a yazılır, bilgisayardaki dosyalar açılır, fotoğraf ve
+  belge gönderilir. Safari'de Paylaş > Ana Ekrana Ekle ile simge olur.
+- "Şu dosyayı telefonuma gönder" derseniz sayfada "Telefona gelenler"de çıkar.
+- Dosyalar: D:\Cador-Paylasim (Telefona / Telefondan).
+- Telefonu kaybederseniz: P tuşu > Bağlantıyı kaldır.
+
+BİLGİ BANKASI (kendi belgeleriniz)
+- Seçtiğiniz klasörlerdeki PDF, Excel, Word ve metin belgelerinin içini bilir.
+- "ACME hakedişinde boru metrajı ne kadar?" gibi sorun; hangi dosyadan aldığını söyler.
+- Klasör eklemek: "Şu klasörü bilgi bankasına ekle" deyin.
+- Yeni ve değişen belgeler açılışta ve 6 saatte bir kendiliğinden eklenir.
+- Taranmış (resim) PDF ve çizimlerin içi okunamaz.
+- Dizin D:\Cador-Yerel\bilgi-bankasi içindedir. İnternet varken bulunan parçalar
+  yanıt için Claude'a gider; internetsizken bilgisayardan çıkmaz.
+
+EKRAN, FARE VE KLAVYE
+- "Hesap makinesini aç, on iki ile otuzu topla." / "Ekranda ne var?"
+- "Not defterini aç, şunu yaz: ..." / "Şu penceredeki Kaydet'e bas."
+- Farenin yanında mavi bir halka ve ne yaptığını yazan etiket görünür.
+- DURDURMAK İÇİN: fareyi oynatın, Esc'e iki kez basın ya da "dur" deyin.
+- Silme, gönderme, satın alma, kapatma gibi işlerde önce sorar; "evet"
+  demeden yapmaz. Parola ve kart alanlarına hiç yazmaz.
+- İnternet gerekir. "Yönetici olarak" açılmış programlara dokunamaz.
+
+AJANLAR (7)
+- Mühendislik, Borsa, Hakediş, Teknoloji, Dünya, Gündem, Sistem.
+
+ÖRNEK KOMUTLAR
+- "Hey Cador, bugün piyasalarda ne var?"
+- "Outlook'taki okunmamış maillerimi özetle."
+- "Data center soğutmasında yeni ne var?"
+- "Hakediş ajanı ne diyor?" / "Kritik güvenlik açığı var mı?"
+- "Yedeklerimi kontrol et." / "Bilgisayarın durumu nasıl?"
+- "Açık Chrome sekmelerimi say." / "Excel'i aç." / "Sesi yüzde otuza indir."
+- "Yarım saat sonra bana toplantıyı hatırlat."
+- "Bunu hatırla: ..." (kalıcı hafızaya kaydeder)
+
+AYARLAR (Cador.bat içinde)
+- JARVIS_ALLOW_WRITES=1  → bilgisayarda işlem yapma izni (silerseniz yalnızca okur)
+- JARVIS_MODEL           → ana model (varsayılan claude-sonnet-5-6)
+- CADOR_AGENTS=0         → arka plan ajanlarını kapatır
+- CADOR_AGENT_MINUTES_BORSA=60 gibi → ajan çalışma aralığı (dakika)
+
+KENDİNİZİ TANITIN
+- Veri klasöründeki profil.txt dosyasına mesleğinizi ve ilgi alanlarınızı yazın.
+  Cador ve ajanlar yanıtlarını buna göre seçer.
+
+VERİLER
+- Hafıza, konuşmalar, ses izi ve ajan raporları: D:\Cador\veri
+  (uygulamanın yanında "veri" klasörü yoksa %USERPROFILE%\.cador).
+  Hafızayı yeni bilgisayara taşımak için bu klasörü kopyalayın.
+
+Ses tanıma modeli: WeSpeaker ResNet34-LM (CC BY 4.0), huggingface.co/onnx-community.
+Cador, github.com/adewaskar/jarvis (MIT lisansı) temel alınarak size özel hazırlanmıştır.
+Ekran ve fare kontrolü ile kırmızı arayüz, Open Ultron'dan (Copyright 2026 Nitish, Apache 2.0,
+github.com/codeWithNitish01/OpenUltron) uyarlanmıştır; lisansı licenses klasöründedir.
+Hologramın baş taraması: Lee Perry-Smith (Infinite Realities), CC BY 3.0.
+Müzik: Kevin MacLeod (incompetech.com), CC BY 4.0.
